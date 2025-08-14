@@ -1,0 +1,311 @@
+{
+  "gds_version": "4.2.0",
+  "query1_times": [
+    0.006077799999729905,
+    0.00925920000008773,
+    0.009090999999898486,
+    0.0063834000002316316,
+    0.006524299999909999
+  ],
+  "query1_avg_time": 0.00746713999997155,
+  "query1_std_time": 0.0015686065179326292,
+  "query1_accuracy_rate": 1.0,
+  "query1_stats": [
+    {
+      "before": {
+        "cpu_percent": 59.24,
+        "mem_usage_mb": 3130.368
+      },
+      "after": {
+        "cpu_percent": 34.78,
+        "mem_usage_mb": 3054.592
+      },
+      "cpu_delta": -24.46,
+      "mem_delta": -75.77599999999984
+    },
+    {
+      "before": {
+        "cpu_percent": 37.04,
+        "mem_usage_mb": 2981.888
+      },
+      "after": {
+        "cpu_percent": 37.34,
+        "mem_usage_mb": 2955.264
+      },
+      "cpu_delta": 0.30000000000000426,
+      "mem_delta": -26.623999999999796
+    },
+    {
+      "before": {
+        "cpu_percent": 47.38,
+        "mem_usage_mb": 2951.168
+      },
+      "after": {
+        "cpu_percent": 38.51,
+        "mem_usage_mb": 2926.592
+      },
+      "cpu_delta": -8.870000000000005,
+      "mem_delta": -24.576000000000022
+    },
+    {
+      "before": {
+        "cpu_percent": 48.24,
+        "mem_usage_mb": 2924.544
+      },
+      "after": {
+        "cpu_percent": 40.26,
+        "mem_usage_mb": 2914.304
+      },
+      "cpu_delta": -7.980000000000004,
+      "mem_delta": -10.239999999999782
+    },
+    {
+      "before": {
+        "cpu_percent": 34.95,
+        "mem_usage_mb": 2914.304
+      },
+      "after": {
+        "cpu_percent": 37.89,
+        "mem_usage_mb": 2914.304
+      },
+      "cpu_delta": 2.9399999999999977,
+      "mem_delta": 0.0
+    }
+  ],
+  "query1_result": "181822",
+  "query2_times": [
+    0.0076822000000902335,
+    0.006638100000145641,
+    0.0066532000000734115,
+    0.009143400000084512,
+    0.008242800000061834
+  ],
+  "query2_avg_time": 0.007671940000091126,
+  "query2_std_time": 0.0010721284055408714,
+  "query2_accuracy_rate": 1.0,
+  "query2_avg_neighbors_count": 5,
+  "query2_sample_neighbors": [
+    "146059",
+    "191600",
+    "171574",
+    "29619",
+    "191599"
+  ],
+  "query2_stats": [
+    {
+      "before": {
+        "cpu_percent": 48.7,
+        "mem_usage_mb": 2915.328
+      },
+      "after": {
+        "cpu_percent": 30.73,
+        "mem_usage_mb": 2915.328
+      },
+      "cpu_delta": -17.970000000000002,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 42.35,
+        "mem_usage_mb": 2915.328
+      },
+      "after": {
+        "cpu_percent": 32.6,
+        "mem_usage_mb": 2912.256
+      },
+      "cpu_delta": -9.75,
+      "mem_delta": -3.0720000000001164
+    },
+    {
+      "before": {
+        "cpu_percent": 34.93,
+        "mem_usage_mb": 2912.256
+      },
+      "after": {
+        "cpu_percent": 32.71,
+        "mem_usage_mb": 2913.28
+      },
+      "cpu_delta": -2.219999999999999,
+      "mem_delta": 1.024000000000342
+    },
+    {
+      "before": {
+        "cpu_percent": 33.85,
+        "mem_usage_mb": 2913.28
+      },
+      "after": {
+        "cpu_percent": 44.56,
+        "mem_usage_mb": 2910.208
+      },
+      "cpu_delta": 10.71,
+      "mem_delta": -3.0720000000001164
+    },
+    {
+      "before": {
+        "cpu_percent": 34.3,
+        "mem_usage_mb": 2910.208
+      },
+      "after": {
+        "cpu_percent": 36.49,
+        "mem_usage_mb": 2910.208
+      },
+      "cpu_delta": 2.190000000000005,
+      "mem_delta": 0.0
+    }
+  ],
+  "query3_times": [
+    0.09317550000014307,
+    0.09568309999986013,
+    0.08979309999995166,
+    0.09178920000022117,
+    0.08825519999982134
+  ],
+  "query3_avg_time": 0.09173921999999948,
+  "query3_std_time": 0.0028959180801933467,
+  "query3_accuracy_rate": 1.0,
+  "query3_avg_neighbors_2hop_count": 16,
+  "query3_sample_neighbors_2hop": [
+    "171575",
+    "171573",
+    "44131",
+    "29619",
+    "29621"
+  ],
+  "query3_stats": [
+    {
+      "before": {
+        "cpu_percent": 45.33,
+        "mem_usage_mb": 3022.848
+      },
+      "after": {
+        "cpu_percent": 50.67,
+        "mem_usage_mb": 3023.872
+      },
+      "cpu_delta": 5.340000000000003,
+      "mem_delta": 1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 46.86,
+        "mem_usage_mb": 3002.368
+      },
+      "after": {
+        "cpu_percent": 38.24,
+        "mem_usage_mb": 3001.344
+      },
+      "cpu_delta": -8.619999999999997,
+      "mem_delta": -1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 33.67,
+        "mem_usage_mb": 3001.344
+      },
+      "after": {
+        "cpu_percent": 32.88,
+        "mem_usage_mb": 3018.752
+      },
+      "cpu_delta": -0.7899999999999991,
+      "mem_delta": 17.4079999999999
+    },
+    {
+      "before": {
+        "cpu_percent": 34.98,
+        "mem_usage_mb": 3018.752
+      },
+      "after": {
+        "cpu_percent": 37.06,
+        "mem_usage_mb": 3009.536
+      },
+      "cpu_delta": 2.0800000000000054,
+      "mem_delta": -9.215999999999894
+    },
+    {
+      "before": {
+        "cpu_percent": 36.58,
+        "mem_usage_mb": 3009.536
+      },
+      "after": {
+        "cpu_percent": 62.64,
+        "mem_usage_mb": 3010.56
+      },
+      "cpu_delta": 26.060000000000002,
+      "mem_delta": 1.0239999999998872
+    }
+  ],
+  "query4_times": [
+    0.01499180000018896,
+    0.01440420000017184,
+    0.016453199999887147,
+    0.01656410000032338,
+    0.013988499999868509
+  ],
+  "query4_avg_time": 0.015280360000087968,
+  "query4_std_time": 0.0011772178571206684,
+  "query4_accuracy_rate": 1.0,
+  "query4_avg_path_length": -1,
+  "query4_path": [],
+  "query4_stats": [
+    {
+      "before": {
+        "cpu_percent": 39.41,
+        "mem_usage_mb": 3010.56
+      },
+      "after": {
+        "cpu_percent": 59.58,
+        "mem_usage_mb": 3021.824
+      },
+      "cpu_delta": 20.17,
+      "mem_delta": 11.264000000000124
+    },
+    {
+      "before": {
+        "cpu_percent": 36.86,
+        "mem_usage_mb": 3014.656
+      },
+      "after": {
+        "cpu_percent": 31.58,
+        "mem_usage_mb": 3022.848
+      },
+      "cpu_delta": -5.280000000000001,
+      "mem_delta": 8.192000000000007
+    },
+    {
+      "before": {
+        "cpu_percent": 38.09,
+        "mem_usage_mb": 3015.68
+      },
+      "after": {
+        "cpu_percent": 37.24,
+        "mem_usage_mb": 3021.824
+      },
+      "cpu_delta": -0.8500000000000014,
+      "mem_delta": 6.144000000000233
+    },
+    {
+      "before": {
+        "cpu_percent": 34.89,
+        "mem_usage_mb": 3021.824
+      },
+      "after": {
+        "cpu_percent": 112.04,
+        "mem_usage_mb": 3031.04
+      },
+      "cpu_delta": 77.15,
+      "mem_delta": 9.215999999999894
+    },
+    {
+      "before": {
+        "cpu_percent": 36.56,
+        "mem_usage_mb": 3030.016
+      },
+      "after": {
+        "cpu_percent": 51.78,
+        "mem_usage_mb": 3031.04
+      },
+      "cpu_delta": 15.219999999999999,
+      "mem_delta": 1.0239999999998872
+    }
+  ],
+  "error": "('Endpoint is not found from url = /query/MyGraph/tg_pagerank, please use GET /endpoints to list all valid endpoints.', 'REST-1000')"
+}

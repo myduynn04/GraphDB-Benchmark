@@ -1,0 +1,22 @@
+{
+    "runs": [
+        {
+            "docker_init_time": 6.541037200000119,
+            "constraint_time": 0.17918970000005174,
+            "nodes_time": 1.096358900000041,
+            "edges_time": 62.501939499999935,
+            "total_online_time": 63.78303880000021,
+            "node_count": 262111,
+            "edge_count": 1234877
+        }
+    ],
+    "average": {
+        "docker_init_time": 6.541037200000119,
+        "constraint_time": 0.17918970000005174,
+        "nodes_time": 1.096358900000041,
+        "edges_time": 62.501939499999935,
+        "total_online_time": 63.78303880000021,
+        "node_count": 262111,
+        "edge_count": 1234877
+    }
+}

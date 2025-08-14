@@ -1,0 +1,424 @@
+{
+  "gds_version": "2.6.2",
+  "query1_times": [
+    0.006720800000039162,
+    0.0067853999998988,
+    0.012845999999626656,
+    0.007107600000381353,
+    0.006401299999197363
+  ],
+  "query1_avg_time": 0.007972219999828667,
+  "query1_std_time": 0.0027360410544418606,
+  "query1_accuracy_rate": 1.0,
+  "query1_stats": [
+    {
+      "before": {
+        "cpu_percent": 0.38,
+        "mem_usage_mb": 1078.272
+      },
+      "after": {
+        "cpu_percent": 0.34,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": -0.03999999999999998,
+      "mem_delta": -1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 0.33,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.4,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.07,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.39,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.42,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.02999999999999997,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.41,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.44,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.030000000000000027,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.6,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.63,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.030000000000000027,
+      "mem_delta": 0.0
+    }
+  ],
+  "query1_result": "182682",
+  "query2_times": [
+    0.00797099999999773,
+    0.007145999999920605,
+    0.006549900000209163,
+    0.018951300000480842,
+    0.009029699999700824
+  ],
+  "query2_avg_time": 0.009929580000061833,
+  "query2_std_time": 0.0051285428221925665,
+  "query2_accuracy_rate": 1.0,
+  "query2_avg_neighbors_count": 5,
+  "query2_sample_neighbors": [
+    "201056",
+    "182684",
+    "182683",
+    "182681",
+    "176363"
+  ],
+  "query2_stats": [
+    {
+      "before": {
+        "cpu_percent": 0.8,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.43,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": -0.37000000000000005,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.42,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.43,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.010000000000000009,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.31,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.3,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": -0.010000000000000009,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.44,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.61,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.16999999999999998,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.59,
+        "mem_usage_mb": 1078.272
+      },
+      "after": {
+        "cpu_percent": 0.63,
+        "mem_usage_mb": 1078.272
+      },
+      "cpu_delta": 0.040000000000000036,
+      "mem_delta": 0.0
+    }
+  ],
+  "query3_times": [
+    0.008708000000297034,
+    0.00830260000020644,
+    0.00794430000041757,
+    0.015231100000164588,
+    0.008352799999556737
+  ],
+  "query3_avg_time": 0.009707760000128473,
+  "query3_std_time": 0.0030994752464075484,
+  "query3_accuracy_rate": 1.0,
+  "query3_avg_neighbors_2hop_count": 9,
+  "query3_sample_neighbors_2hop": [
+    "208661",
+    "208019",
+    "201057",
+    "182684",
+    "182683"
+  ],
+  "query3_stats": [
+    {
+      "before": {
+        "cpu_percent": 0.54,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.6,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": 0.05999999999999994,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.38,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.66,
+        "mem_usage_mb": 1078.272
+      },
+      "cpu_delta": 0.28,
+      "mem_delta": 1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 0.62,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.38,
+        "mem_usage_mb": 1077.248
+      },
+      "cpu_delta": -0.24,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.57,
+        "mem_usage_mb": 1077.248
+      },
+      "after": {
+        "cpu_percent": 0.67,
+        "mem_usage_mb": 1078.272
+      },
+      "cpu_delta": 0.10000000000000009,
+      "mem_delta": 1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 0.57,
+        "mem_usage_mb": 1078.272
+      },
+      "after": {
+        "cpu_percent": 0.51,
+        "mem_usage_mb": 1078.272
+      },
+      "cpu_delta": -0.05999999999999994,
+      "mem_delta": 0.0
+    }
+  ],
+  "gds_project_time": 0.14022709999971994,
+  "query4_times": [
+    0.032501800000318326,
+    0.03201329999956215,
+    0.0342185999998037,
+    0.032505300000593706,
+    0.026063499999509077
+  ],
+  "query4_avg_time": 0.03146049999995739,
+  "query4_std_time": 0.003131142969653241,
+  "query4_accuracy_rate": 1.0,
+  "query4_avg_path_length": 17,
+  "query4_path": [
+    "182682",
+    "176363",
+    "85347",
+    "59049",
+    "23008",
+    "36456",
+    "37640",
+    "71390",
+    "91372",
+    "76674",
+    "54288",
+    "86334",
+    "90191",
+    "58100",
+    "58104",
+    "70707",
+    "98437",
+    "109614"
+  ],
+  "query4_stats": [
+    {
+      "before": {
+        "cpu_percent": 0.68,
+        "mem_usage_mb": 1082.368
+      },
+      "after": {
+        "cpu_percent": 0.44,
+        "mem_usage_mb": 1083.392
+      },
+      "cpu_delta": -0.24000000000000005,
+      "mem_delta": 1.0240000000001146
+    },
+    {
+      "before": {
+        "cpu_percent": 0.56,
+        "mem_usage_mb": 1083.392
+      },
+      "after": {
+        "cpu_percent": 0.9,
+        "mem_usage_mb": 1083.392
+      },
+      "cpu_delta": 0.33999999999999997,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.54,
+        "mem_usage_mb": 1083.392
+      },
+      "after": {
+        "cpu_percent": 0.5,
+        "mem_usage_mb": 1083.392
+      },
+      "cpu_delta": -0.040000000000000036,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.64,
+        "mem_usage_mb": 1083.392
+      },
+      "after": {
+        "cpu_percent": 0.49,
+        "mem_usage_mb": 1083.392
+      },
+      "cpu_delta": -0.15000000000000002,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.5,
+        "mem_usage_mb": 1083.392
+      },
+      "after": {
+        "cpu_percent": 0.29,
+        "mem_usage_mb": 1083.392
+      },
+      "cpu_delta": -0.21000000000000002,
+      "mem_delta": 0.0
+    }
+  ],
+  "query5_times": [
+    0.3482088999999178,
+    0.32704569999987143,
+    0.33748860000014247,
+    0.33821639999951003,
+    0.3250407000004998
+  ],
+  "query5_avg_time": 0.3352000599999883,
+  "query5_std_time": 0.009397763338681961,
+  "query5_accuracy_rate": 1.0,
+  "query5_top_products": [
+    [
+      "33",
+      266.0237594856841
+    ],
+    [
+      "93",
+      235.5244758827532
+    ],
+    [
+      "8",
+      204.7636397460371
+    ],
+    [
+      "94",
+      191.04091719629244
+    ],
+    [
+      "2501",
+      190.0351310903848
+    ]
+  ],
+  "query5_stats": [
+    {
+      "before": {
+        "cpu_percent": 0.45,
+        "mem_usage_mb": 1084.416
+      },
+      "after": {
+        "cpu_percent": 0.51,
+        "mem_usage_mb": 1085.44
+      },
+      "cpu_delta": 0.06,
+      "mem_delta": 1.0240000000001146
+    },
+    {
+      "before": {
+        "cpu_percent": 0.52,
+        "mem_usage_mb": 1085.44
+      },
+      "after": {
+        "cpu_percent": 0.59,
+        "mem_usage_mb": 1086.464
+      },
+      "cpu_delta": 0.06999999999999995,
+      "mem_delta": 1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 0.63,
+        "mem_usage_mb": 1085.44
+      },
+      "after": {
+        "cpu_percent": 0.49,
+        "mem_usage_mb": 1085.44
+      },
+      "cpu_delta": -0.14,
+      "mem_delta": 0.0
+    },
+    {
+      "before": {
+        "cpu_percent": 0.54,
+        "mem_usage_mb": 1085.44
+      },
+      "after": {
+        "cpu_percent": 0.47,
+        "mem_usage_mb": 1086.464
+      },
+      "cpu_delta": -0.07000000000000006,
+      "mem_delta": 1.0239999999998872
+    },
+    {
+      "before": {
+        "cpu_percent": 0.58,
+        "mem_usage_mb": 1086.464
+      },
+      "after": {
+        "cpu_percent": 0.46,
+        "mem_usage_mb": 1086.464
+      },
+      "cpu_delta": -0.11999999999999994,
+      "mem_delta": 0.0
+    }
+  ]
+}

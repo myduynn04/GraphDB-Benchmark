@@ -1,0 +1,29 @@
+================= TỔNG KẾT NEO4J (5 LẦN CHẠY) =================
+
+Lần chạy 1:
+  Thời gian nạp Offline (neo4j-admin): 9.0463 giây
+  Tổng thời gian nạp Online (bao gồm constraint): 29.4493 giây
+  [SO SÁNH] Offline nhanh hơn Online 3.26 lần
+
+Lần chạy 2:
+  Thời gian nạp Offline (neo4j-admin): 8.7684 giây
+  Tổng thời gian nạp Online (bao gồm constraint): 26.4204 giây
+  [SO SÁNH] Offline nhanh hơn Online 3.01 lần
+
+Lần chạy 3:
+  Thời gian nạp Offline (neo4j-admin): 9.6121 giây
+  Tổng thời gian nạp Online (bao gồm constraint): 26.8316 giây
+  [SO SÁNH] Offline nhanh hơn Online 2.79 lần
+
+Lần chạy 4:
+  Thời gian nạp Offline (neo4j-admin): 8.4923 giây
+  Tổng thời gian nạp Online (bao gồm constraint): 24.0632 giây
+  [SO SÁNH] Offline nhanh hơn Online 2.83 lần
+
+Lần chạy 5:
+  Thời gian nạp Offline (neo4j-admin): 8.6096 giây
+  Tổng thời gian nạp Online (bao gồm constraint): 26.3400 giây
+  [SO SÁNH] Offline nhanh hơn Online 3.06 lần
+
+Thời gian trung bình Offline: 8.9057 giây
+Thời gian trung bình Online: 26.6209 giây

@@ -1,0 +1,15 @@
+{
+  "ingestion_time_sec": 7.7734,
+  "docker_init_time_sec": 7.2325,
+  "index_wait_time_sec": 1.0249,
+  "node_count": 262111,
+  "rel_count": 1234877,
+  "storage_footprint_mb": 632.08,
+  "storage_breakdown_mb": {
+    "/data": 632.08
+  },
+  "system_stats_post_import": {
+    "cpu_percent": "0.90%",
+    "mem_usage": "395.3MiB / 7.646GiB"
+  }
+}

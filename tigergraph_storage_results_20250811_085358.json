@@ -1,0 +1,15 @@
+{
+  "ingestion_time_sec": 4.1725,
+  "docker_init_time_sec": 60.031,
+  "index_wait_time_sec": 0,
+  "vertex_count": 221486,
+  "edge_count": 90398,
+  "storage_footprint_mb": 0.0,
+  "storage_breakdown_mb": {
+    "/home/tigergraph/tigergraph/data/gstore": 0
+  },
+  "system_stats_post_import": {
+    "cpu_percent": "69.28%",
+    "mem_usage": "3.328GiB / 7.646GiB"
+  }
+}

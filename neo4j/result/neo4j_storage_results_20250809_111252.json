@@ -1,0 +1,16 @@
+{
+  "ingestion_time_sec": 8.8565,
+  "docker_init_time_sec": 8.7572,
+  "index_wait_time_sec": 1.1203,
+  "node_count": 262111,
+  "rel_count": 1234877,
+  "storage_footprint_mb": 79.76,
+  "storage_breakdown_mb": {
+    "/data/databases/neo4j": 79.76,
+    "/data/schema/neo4j": 0.0
+  },
+  "system_stats_post_import": {
+    "cpu_percent": "1.78%",
+    "mem_usage": "386.2MiB / 7.646GiB"
+  }
+}

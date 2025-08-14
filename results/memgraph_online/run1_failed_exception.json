@@ -1,0 +1,8 @@
+{
+  "run_number": 1,
+  "phase": "constraint",
+  "status": "failed",
+  "docker_init_time": 4.2960053000006155,
+  "constraint_time": 0.13501780000024155,
+  "error_message": "Error on line 4 position 17. The underlying parsing error is mismatched input 'WHERE' expecting '}'"
+}

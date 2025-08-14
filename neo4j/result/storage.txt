@@ -1,0 +1,206 @@
+Bắt đầu đo STORAGE FOOTPRINT cho Neo4j...
+
+==================================================
+  BẮT ĐẦU ĐO STORAGE FOOTPRINT: NEO4J (OFFLINE IMPORT)
+==================================================
+[INFO] Tất cả file đầu vào đã được kiểm tra.
+[INFO] Dọn dẹp thư mục dữ liệu cũ: d:\Dowload\Paper\BenchmarkGraphDB\neo4j\data
+neo4j_benchmark_data_20250809_111212
+
+[SUCCESS] Lệnh thực thi thành công.
+
+[INFO] Đang thực thi lệnh: docker run --rm --name neo4j-temp-import-20250809_111212 -v d:\Dowload\Paper\BenchmarkGraphDB\data_original:/import -v neo4j_benchmark_data_20250809_111212:/data neo4j:5.18.0 cp /import/nodes.csv /import/edges.csv /data/
+[SUCCESS] Lệnh thực thi thành công.
+
+[INFO] Đang thực thi lệnh: docker run --rm --name neo4j-import-20250809_111214 -v neo4j_benchmark_data_20250809_111212:/data neo4j:5.18.0 neo4j-admin database import full --overwrite-destination=true --nodes=Product=/data/nodes.csv --relationships=CO_PURCHASED=/data/edges.csv
+Neo4j version: 5.18.0
+Importing the contents of these files into /data/databases/neo4j:
+Nodes:
+  [Product]:
+  /data/nodes.csv
+
+Relationships:
+  CO_PURCHASED:
+  /data/edges.csv
+
+
+Available resources:
+  Total machine memory: 7.646GiB
+  Free machine memory: 6.221GiB
+  Max heap memory : 1.700GiB
+  Max worker threads: 12
+  Configured max memory: 4.116GiB
+  High parallel IO: true
+
+
+Import starting 2025-08-09 04:12:19.253+0000
+  Estimated number of nodes: 262.11 k
+  Estimated number of node properties: 262.11 k
+  Estimated number of relationships: 1.32 M
+  Estimated number of relationship properties: 0.00
+  Estimated disk space usage: 56.90MiB
+  Estimated required memory usage: 513.6MiB
+
+(1/4) Node import 2025-08-09 04:12:19.266+0000
+  Estimated number of nodes: 262.11 k
+  Estimated disk space usage: 14.25MiB
+  Estimated required memory usage: 513.6MiB
+-......... .......... .......... .......... ..........   5% ∆789ms [789ms]
+.......... .......... .......... .......... ..........  10% ∆1ms [790ms]
+.......... .......... .......... .......... ..........  15% ∆72ms [863ms]
+.......... .......... .......... .......... ..........  20% ∆0ms [863ms]
+.......... .......... .......... .......... ..........  25% ∆0ms [864ms]
+.......... .......... .......... .......... ..........  30% ∆0ms [865ms]
+.......... .......... .......... .......... ..........  35% ∆0ms [865ms]
+.......... .......... .......... .......... ..........  40% ∆0ms [865ms]
+.......... .......... .......... .......... ..........  45% ∆0ms [865ms]
+.......... .......... .......... .......... ..........  50% ∆0ms [866ms]
+.......... .......... .......... .......... ..........  55% ∆1ms [867ms]
+.......... .......... .......... .......... ..........  60% ∆0ms [867ms]
+.......... .......... .......... .......... ..........  65% ∆0ms [867ms]
+.......... .......... .......... .......... ..........  70% ∆0ms [867ms]
+.......... .......... .......... .......... ..........  75% ∆0ms [868ms]
+.......... .......... .......... .......... ..........  80% ∆0ms [868ms]
+.......... .......... .......... .......... ..........  85% ∆0ms [868ms]
+.......... .......... .......... .......... ..........  90% ∆0ms [868ms]
+.......... .......... .......... .......... ..........  95% ∆0ms [868ms]
+.......... .......... .......... .......... .......... 100% ∆0ms [868ms]
+Node import COMPLETED in 871ms
+
+(2/4) Relationship import 2025-08-09 04:12:20.137+0000
+  Estimated number of relationships: 1.32 M
+  Estimated disk space usage: 42.66MiB
+  Estimated required memory usage: 518.6MiB
+.......... .......... .......... .......... ..........   5% ∆821ms [821ms]
+.......... .......... .......... .......... ..........  10% ∆0ms [821ms]
+.......... .......... .......... .......... ..........  15% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  20% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  25% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  30% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  35% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  40% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  45% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  50% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  55% ∆0ms [822ms]
+.......... .......... .......... .......... ..........  60% ∆0ms [823ms]
+.......... .......... .......... .......... ..........  65% ∆79ms [902ms]
+.......... .......... .......... .......... ..........  70% ∆0ms [902ms]
+.......... .......... .......... .......... ..........  75% ∆0ms [902ms]
+.......... .......... .......... .......... ..........  80% ∆0ms [902ms]
+.......... .......... .......... .......... ..........  85% ∆0ms [902ms]
+.......... .......... .......... .......... ..........  90% ∆0ms [902ms]
+.......... .......... .......... .......... ..........  95% ∆0ms [902ms]
+.......... .......... .......... .......... .......... 100% ∆0ms [902ms]
+Relationship import COMPLETED in 903ms
+
+(3/4) Relationship linking 2025-08-09 04:12:21.041+0000
+  Estimated required memory usage: 512.7MiB
+-......... .......... .......... .......... ..........   5% ∆499ms [499ms]
+.......... .......... .......-.. .......... ..........  10% ∆428ms [928ms]
+.......... .......... .......... .......... ..........  15% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  20% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  25% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  30% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  35% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  40% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  45% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  50% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  55% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  60% ∆0ms [928ms]
+.......... .......... .......... .......... ..........  65% ∆0ms [929ms]
+.......... .......... .......... .......... ..........  70% ∆0ms [929ms]
+.......... .......... .......... .......... ..........  75% ∆0ms [929ms]
+.......... .......... .......... .......... ..........  80% ∆0ms [929ms]
+.......... .......... .......... .......... ..........  85% ∆0ms [929ms]
+.......... .......... .......... .......... ..........  90% ∆0ms [929ms]
+.......... .......... .......... .......... ..........  95% ∆0ms [929ms]
+.......... .......... .......... .......... .......... 100% ∆0ms [929ms]
+Relationship linking COMPLETED in 929ms
+
+(4/4) Post processing 2025-08-09 04:12:21.971+0000
+  Estimated required memory usage: 510.0MiB
+-......... .......... .......... .......... ..........   5% ∆841ms [841ms]
+.......... .......... .......... .......... ..........  10% ∆0ms [841ms]
+.......... .......... .......... .......... ..........  15% ∆0ms [841ms]
+.......... .......... .......... .......... ..........  20% ∆0ms [841ms]
+.......... .......... .......... .......... ..........  25% ∆0ms [841ms]
+.......... .......... .......... .......... ..........  30% ∆0ms [841ms]
+.......... .......... .......... .......... ..........  35% ∆0ms [841ms]
+.......... .......... .......... .......... ..........  40% ∆284ms [1s 126ms]
+.......... .......... .......... .......... ..........  45% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  50% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  55% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  60% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  65% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  70% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  75% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  80% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  85% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  90% ∆0ms [1s 126ms]
+.......... .......... .......... .......... ..........  95% ∆0ms [1s 126ms]
+.......... .......... .......... .......... .......... 100% ∆0ms [1s 126ms]
+Post processing COMPLETED in 1s 127ms
+
+
+IMPORT DONE in 4s 225ms.
+Imported:
+  262111 nodes
+  1234877 relationships
+  262111 properties
+Peak memory usage: 549.7MiB
+
+[SUCCESS] Lệnh thực thi thành công.
+
+--------------------------------------------------
+[KẾT QUẢ] Thời gian nạp OFFLINE của Neo4j: 8.8565 giây
+--------------------------------------------------
+
+[INFO] Đang thực thi lệnh: docker run -d --name neo4j-storage-check-20250809_111223 -p 7687:7687 -p 7474:7474 -v neo4j_benchmark_data_20250809_111212:/data --env NEO4J_AUTH=neo4j/password neo4j:5.18.0
+551a7d238ee04a24973463b48c0e31f8c115ba1449a2fbc7cd0e993122d04987
+
+[SUCCESS] Lệnh thực thi thành công.
+[INFO] Neo4j đã sẵn sàng.
+[INFO] Tất cả index đã ONLINE.
+[INFO] Thời gian đợi index ONLINE: 1.1203 giây
+[INFO] Dừng container để đo dung lượng...
+
+[INFO] Đang thực thi lệnh: docker stop neo4j-storage-check-20250809_111223
+neo4j-storage-check-20250809_111223
+
+[SUCCESS] Lệnh thực thi thành công.
+
+[INFO] Đang thực thi lệnh: docker run --rm -v neo4j_benchmark_data_20250809_111212:/data neo4j:5.18.0 bash -lc test -d /data/databases/neo4j && du -sb /data/databases/neo4j 2>/dev/null || echo 0 /data/databases/neo4j
+83632128        /data/databases/neo4j
+
+[SUCCESS] Lệnh thực thi thành công.
+[INFO] /data/databases/neo4j: 79.76 MB
+
+[INFO] Đang thực thi lệnh: docker run --rm -v neo4j_benchmark_data_20250809_111212:/data neo4j:5.18.0 bash -lc test -d /data/schema/neo4j && du -sb /data/schema/neo4j 2>/dev/null || echo 0 /data/schema/neo4j
+0 /data/schema/neo4j
+
+[SUCCESS] Lệnh thực thi thành công.
+[INFO] /data/schema/neo4j: 0.00 MB
+[KẾT QUẢ] Storage Footprint (MB): 79.76
+
+[INFO] Đang thực thi lệnh: docker start neo4j-storage-check-20250809_111223
+neo4j-storage-check-20250809_111223
+
+[SUCCESS] Lệnh thực thi thành công.
+[INFO] Neo4j đã sẵn sàng.
+[KẾT QUẢ] Số node: 262111 | Số relationship: 1234877
+
+[INFO] Đang thực thi lệnh: docker stats --no-stream --format {{json .}} neo4j-storage-check-20250809_111223
+{"BlockIO":"139kB / 487kB","CPUPerc":"1.78%","Container":"neo4j-storage-check-20250809_111223","ID":"551a7d238ee0","MemPerc":"4.93%","MemUsage":"386.2MiB / 7.646GiB","Name":"neo4j-storage-check-20250809_111223","NetIO":"4.78kB / 2.71kB","PIDs":"73"}
+
+[SUCCESS] Lệnh thực thi thành công.
+
+[SUCCESS] Lệnh thực thi thành công.
+[SUCCESS] Lệnh thực thi thành công.
+[INFO] Kết quả đã được lưu vào: d:\Dowload\Paper\BenchmarkGraphDB\neo4j_storage_results_20250809_111252.json
+[INFO] Container được giữ lại để đo hiệu năng truy vấn.
+
+================= TỔNG KẾT NEO4J =================
+Thời gian nạp Offline: 8.8565 giây
+Storage Footprint (databases + schema): 79.76 MB
+Container neo4j-storage-check-20250809_111223 được giữ lại để đo hiệu năng truy vấn.
+===================================================

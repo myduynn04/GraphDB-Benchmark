@@ -1,0 +1,29 @@
+{
+  "mode": "online_load_csv",
+  "image": "neo4j:5.18.0",
+  "container": "neo4j-online-20250810_212639",
+  "volume": "neo4j_online_20250810_212639",
+  "docker_init_time_sec": 7.6828,
+  "index_wait_time_before_sec": 0.5141,
+  "nodes_time_sec": 3.329,
+  "rels_time_sec": 17.114,
+  "pure_ingest_time_sec": 20.443,
+  "node_count": 262111,
+  "rel_count": 1234877,
+  "storage_footprint_mb": 90.55,
+  "storage_breakdown_mb": {
+    "/data/databases/neo4j": 90.55,
+    "/data/schema/neo4j": 0.0
+  },
+  "system_stats_post_import": {
+    "BlockIO": "5.38MB / 537kB",
+    "CPUPerc": "0.79%",
+    "Container": "neo4j-online-20250810_212639",
+    "ID": "f49ae5971c23",
+    "MemPerc": "29.91%",
+    "MemUsage": "2.287GiB / 7.646GiB",
+    "Name": "neo4j-online-20250810_212639",
+    "NetIO": "3.45kB / 1.6kB",
+    "PIDs": "72"
+  }
+}

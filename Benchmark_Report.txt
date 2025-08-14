@@ -1,0 +1,208 @@
+# Benchmark Graph Database Report
+
+## Giới thiệu về Graph Database
+Graph Database là một loại cơ sở dữ liệu được thiết kế để lưu trữ và truy vấn dữ liệu dưới dạng đồ thị. Đồ thị bao gồm các đỉnh (nodes) và các cạnh (edges), giúp biểu diễn mối quan hệ giữa các thực thể một cách tự nhiên. Graph Database thường được sử dụng trong các bài toán như phân tích mạng xã hội, hệ thống gợi ý, phát hiện gian lận, và tối ưu hóa đường đi.
+
+### Lợi ích của Graph Database
+- **Hiệu năng cao**: Tối ưu hóa cho các truy vấn liên quan đến mối quan hệ.
+- **Biểu diễn tự nhiên**: Dễ dàng biểu diễn các mối quan hệ phức tạp.
+- **Khả năng mở rộng**: Hỗ trợ xử lý dữ liệu lớn và phức tạp.
+
+## Giới thiệu về 3 Graph Database được chọn
+### Neo4j
+Neo4j là một trong những Graph Database phổ biến nhất, được thiết kế để xử lý các mối quan hệ phức tạp với hiệu năng cao. Nó hỗ trợ ngôn ngữ truy vấn Cypher, giúp dễ dàng thực hiện các truy vấn đồ thị. Neo4j thường được sử dụng trong các bài toán như phân tích mạng xã hội, hệ thống gợi ý, và quản lý dữ liệu.
+
+### Memgraph
+Memgraph là một Graph Database in-memory, tập trung vào hiệu năng truy vấn nhanh và tích hợp với các thuật toán đồ thị thông qua MAGE (Memgraph Advanced Graph Extensions). Memgraph hỗ trợ ngôn ngữ truy vấn Cypher và thường được sử dụng trong các bài toán yêu cầu xử lý dữ liệu thời gian thực.
+
+### TigerGraph
+TigerGraph là một Graph Database được tối ưu hóa cho các bài toán phân tích đồ thị phức tạp. Nó hỗ trợ ngôn ngữ truy vấn GSQL và có khả năng xử lý dữ liệu lớn với hiệu năng cao. TigerGraph thường được sử dụng trong các bài toán như phân tích mạng lưới, phát hiện gian lận, và tối ưu hóa đường đi.
+
+## Cấu hình
+### Máy host
+- **CPU**: Intel Core i7-9750H (6 nhân, 12 luồng, 2.6 GHz, Turbo 4.5 GHz)
+- **RAM**: 16 GB DDR4
+- **Ổ cứng**: SSD NVMe
+- **Hệ điều hành**: Windows 11 Pro 64-bit
+
+### Docker
+- **Docker Engine**: 28.1.1
+- **Bộ nhớ khả dụng trong container**: 7.646 GiB
+- **Số luồng CPU container**: 12
+
+## Cơ sở dữ liệu
+- **Neo4j**: neo4j:5.18.0 (official)
+- **TigerGraph**: tigergraph/community:4.2.0
+- **Memgraph**: memgraph/memgraph-mage:latest
+
+### SNAP: Network datasets: Amazon co-purchasing network
+- **Số lượng đỉnh (nodes)**: 262,111
+- **Số lượng cạnh (edges)**: 1,234,877
+- **Tổng số entity**: 1,496,988 (node + relationship)
+- **Tổng số property**: 262,111 (chỉ trên node)
+- **Đường kính đồ thị (diameter)**: 32
+- **Đường kính hiệu quả tại phân vị 90% (90-percentile effective diameter)**: 11
+- **Hệ số kết cụm trung bình (average clustering coefficient)**: 0.4198
+- **Số lượng tam giác (triangles)**: 717,719
+
+## Các tiêu chí đánh giá
+### Thời gian nạp dữ liệu
+- **Cách tính thời gian**:
+  - **Offline**: T_off = t_kết thúc import - t_bắt đầu import
+  - **Online**: T_onl = t_kết thúc nạp - t_bắt đầu tạo constraint
+    - T_onl = T_constraint + T_node + T_relationship
+
+### Dung lượng lưu trữ
+- **Dung lượng lưu trữ (Storage Footprint)**: Tổng dung lượng trên đĩa mà cơ sở dữ liệu chiếm dụng sau khi đã nạp toàn bộ dữ liệu. Chỉ số này được đo bằng cách kiểm tra kích thước thư mục dữ liệu chính của database bên trong Docker volume.
+- **Tài nguyên sử dụng sau khi nạp (Post-Import Resource Usage)**:
+  - **CPU Usage**: Tỷ lệ phần trăm CPU mà container của database sử dụng tại thời điểm đo, được lấy từ `docker stats`. Chỉ số này phản ánh mức độ hoạt động của các tiến trình nền.
+  - **Memory Usage**: Dung lượng RAM mà container của database đang sử dụng tại thời điểm đo, được lấy từ `docker stats`. Nó thể hiện "dấu chân bộ nhớ" (memory footprint) của database sau khi nạp dữ liệu, cho biết lượng RAM cần thiết để vận hành.
+
+## Đo hiệu năng truy vấn: tốc độ truy vấn
+
+### Các chỉ số đo lường phía Client
+Ngoài tốc độ truy vấn, hai chỉ số sau cũng được đo lường từ phía client script (Python) để đánh giá tài nguyên mà ứng dụng cần sử dụng:
+
+- **CPU Usage (Client-side)**: Tỷ lệ phần trăm CPU mà **tiến trình Python (client)** sử dụng trong quá trình thực thi một truy vấn.
+  - **Lưu ý**: Chỉ số này đo lường tài nguyên của ứng dụng gửi yêu cầu, **không phải** của máy chủ cơ sở dữ liệu. Đối với các truy vấn rất nhanh, giá trị này có thể là 0.00% vì thời gian chủ yếu là chờ đợi phản hồi từ server (I/O Wait), không tiêu tốn CPU của client.
+
+- **Memory Usage (Client-side)**: Tổng dung lượng bộ nhớ (RAM) mà **tiến trình Python (client)** sử dụng tại thời điểm *sau khi* truy vấn hoàn tất.
+  - **Lưu ý**: Đây là tổng bộ nhớ của toàn bộ ứng dụng client (bao gồm cả trình thông dịch, các thư viện, và dữ liệu đã tải), không phải là lượng bộ nhớ tăng thêm do truy vấn. Nó phản ánh yêu cầu bộ nhớ tổng thể của ứng dụng khi tương tác với cơ sở dữ liệu.
+
+## Các câu query được dùng
+Trong quá trình benchmark, 5 câu query sau được sử dụng để đánh giá hiệu năng của các Graph Database:
+
+1. **Single Node Lookup**:
+   - Truy vấn tìm kiếm một đỉnh cụ thể trong đồ thị dựa trên thuộc tính `id`.
+
+2. **1-hop Neighbors**:
+   - Truy vấn tìm kiếm các đỉnh láng giềng trực tiếp (1-hop) của một đỉnh cụ thể.
+
+3. **2-hop Neighbors (DISTINCT)**:
+   - Truy vấn tìm kiếm các đỉnh láng giềng ở khoảng cách 2-hop, loại bỏ các đỉnh trùng lặp.
+
+4. **Shortest Path**:
+   - Tính toán đường đi ngắn nhất giữa hai đỉnh trong đồ thị bằng thuật toán Dijkstra.
+
+5. **PageRank**:
+   - Tính toán độ quan trọng của các đỉnh trong đồ thị bằng thuật toán PageRank, thường được sử dụng trong phân tích mạng xã hội và hệ thống gợi ý.
+
+### Neo4j (Cypher)
+- **Q1 – Single Node Lookup**:
+  ```cypher
+  MATCH (p:Product {productId: $id}) RETURN p.productId
+  ```
+- **Q2 – 1-hop Neighbors**:
+  ```cypher
+  MATCH (p1:Product {productId:$id})-[:BOUGHT_TOGETHER]->(p2:Product) RETURN p2.productId
+  ```
+- **Q3 – 2-hop Neighbors (DISTINCT)**:
+  ```cypher
+  MATCH (p1:Product {productId:$id})-[:BOUGHT_TOGETHER]->(:Product)-[:BOUGHT_TOGETHER]->(p3:Product)
+  WHERE p3.productId <> $id
+  RETURN DISTINCT p3.productId
+  ```
+- **Q4 – Shortest Path (GDS Dijkstra)**:
+  ```cypher
+  CALL gds.shortestPath.dijkstra.stream('benchGraph', {sourceNode:p1, targetNode:p2})
+  ```
+- **Q5 – PageRank (GDS)**:
+  ```cypher
+  CALL gds.pageRank.stream('benchGraph')
+  YIELD nodeId, score
+  RETURN gds.util.asNode(nodeId).productId AS id, score
+  ORDER BY score DESC LIMIT 5
+  ```
+
+### Memgraph (Cypher + MAGE)
+- **Q1 – Single Node Lookup**:
+  ```cypher
+  MATCH (p:Product {productId: $id}) RETURN p.productId
+  ```
+- **Q2 – 1-hop Neighbors**:
+  ```cypher
+  MATCH (p1:Product {productId:$id})-[:BOUGHT_TOGETHER]->(p2:Product) RETURN p2.productId
+  ```
+- **Q3 – 2-hop Neighbors (DISTINCT)**:
+  ```cypher
+  MATCH (p1:Product {productId:$id})-[:BOUGHT_TOGETHER]->(:Product)-[:BOUGHT_TOGETHER]->(p3:Product)
+  WHERE p3.productId <> $id
+  RETURN DISTINCT p3.productId
+  ```
+- **Q4 – Shortest Path (MAGE)**:
+  ```cypher
+  CALL algo.shortest_path_dijkstra('benchGraph', {sourceNode:p1, targetNode:p2})
+  ```
+- **Q5 – PageRank (MAGE)**:
+  ```cypher
+  CALL pagerank.calculate('benchGraph')
+  YIELD nodeId, score
+  RETURN nodeId, score
+  ORDER BY score DESC LIMIT 5
+  ```
+
+### TigerGraph (GSQL)
+- **Q1 – Single Node Lookup**:
+  ```sql
+  SELECT p.id FROM Product WHERE p.id = $id
+  ```
+- **Q2 – 1-hop Neighbors**:
+  ```sql
+  SELECT p2.id FROM Product p1, Product p2 WHERE p1.id = $id AND p1.BOUGHT_TOGETHER = p2.id
+  ```
+- **Q3 – 2-hop Neighbors (DISTINCT)**:
+  ```sql
+  SELECT DISTINCT p3.id FROM Product p1, Product p3 WHERE p1.id = $id AND p1.BOUGHT_TOGETHER = p2.id AND p2.BOUGHT_TOGETHER = p3.id AND p3.id <> $id
+  ```
+- **Q4 – Shortest Path**:
+  ```sql
+  RUN shortest_path_dijkstra(sourceNode:p1, targetNode:p2)
+  ```
+- **Q5 – PageRank**:
+  ```sql
+  RUN pagerank(graph:'benchGraph') RETURN nodeId, score ORDER BY score DESC LIMIT 5
+  ```
+
+## Kết quả Benchmark
+### Thời gian nạp dữ liệu
+| Database   | Online   | Offline  |
+|------------|----------|----------|
+| Neo4j      | 26.6209s | 8.1422s  |
+| Memgraph   | 65.3808s | N/A      |
+| TigerGraph | 30.1803s | N/A      |
+
+### Dung lượng lưu trữ
+| Database   | Full-disk |
+|------------|-----------|
+| Neo4j      | 90.55MB   |
+| Memgraph   | 99.26MB   |
+| TigerGraph | 142MB     |
+
+### Tài nguyên sử dụng
+| Database   | CPU Usage | RAM Usage           |
+|------------|-----------|---------------------|
+| Neo4j      | 0.94%     | 2.31GiB / 7.646GiB  |
+| Memgraph   | 0.06%     | 723.4MiB / 7.47GiB  |
+| TigerGraph | 71.19%    | 3.421GB / 7.573GiB  |
+
+### Hiệu năng truy vấn
+| Query               | Neo4j   | Memgraph | TigerGraph |
+|---------------------|---------|----------|------------|
+| Single Node Lookup  | 0.00797 | 0.0880   | 0.0071     |
+| 1-hop Neighbors     | 0.00993 | 0.0880   | 0.0077     |
+| 2-hop Neighbors     | 0.00971 | 0.0881   | 0.0898     |
+| Shortest Path       | 0.03146 | 7.6862   | 0.0175     |
+| Graph Algorithm     | 0.3352  | 0.5758   | 3.7620     |
+
+Lưu ý: Trong môi trường Neo4j online hiện tại, GDS có thể không khả dụng; nếu thiếu GDS, các phép đo Q4–Q5 sẽ bị bỏ qua trong script và không tạo số liệu mới. Bảng trên phản ánh số liệu gần nhất thu được cho mỗi hệ.
+
+## Kết luận
+- **Neo4j**: Thích hợp cho các bài toán yêu cầu thời gian nạp dữ liệu nhanh và hiệu năng truy vấn tốt.
+- **Memgraph**: Hiệu năng truy vấn ổn định nhưng thời gian nạp dữ liệu lâu hơn.
+- **TigerGraph**: Hiệu năng cao với các thuật toán đồ thị nhưng sử dụng tài nguyên lớn.
+
+### Khuyến nghị
+Tùy thuộc vào bài toán cụ thể, bạn có thể chọn graph database phù hợp:
+- **Neo4j**: Phù hợp với các bài toán yêu cầu hiệu năng truy vấn nhanh và tài nguyên thấp.
+- **Memgraph**: Thích hợp cho các bài toán cần tích hợp với MAGE.
+- **TigerGraph**: Lý tưởng cho các bài toán phân tích đồ thị phức tạp.

@@ -1,0 +1,9 @@
+{
+  "total_online_time": 26.33995649999997,
+  "constraint_time": 0.7728620999996565,
+  "nodes_time": 5.120873899999879,
+  "rels_time": 20.445442400000047,
+  "docker_init_time": 7.70967759999985,
+  "node_count": 262111,
+  "rel_count": 1234877
+}
